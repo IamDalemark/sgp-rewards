@@ -1,3 +1,3 @@
 export default {
-  solidity: "0.8.30",
+  solidity: "^0.8.24",
 };
